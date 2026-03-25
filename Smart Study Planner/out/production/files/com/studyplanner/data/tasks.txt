@@ -1,3 +1,0 @@
-COUNTER=3
-T001|Study|CSE2006|25-03-2026 15:44|10|true|
-R002|Reminder|WATER|25-03-2026 15:44|0|true|Optional message
