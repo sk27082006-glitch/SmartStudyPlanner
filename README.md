@@ -143,15 +143,9 @@ The file is automatically loaded when the app starts and saved after every chang
 
 ---
 
-## 📸 Screenshots
-
-> *(Add screenshots of your app here after running it)*
-
----
-
 ## 👤 Author
 
-- **Name:** [Your Name]
-- **Roll No:** [Your Roll Number]
+- **Name:** Surabhi Kumari
+- **Reg No:** 24BAI10107
 - **Course:** Programming in Java
-- **Institution:** [Your Institution]
+- **Institution:** VIT Bhopal
